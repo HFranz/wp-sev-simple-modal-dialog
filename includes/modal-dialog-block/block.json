@@ -1,0 +1,20 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "sev-simple-modal-dialog/modal-dialog",
+    "title": "Modal Dialog",
+    "category": "widgets",
+    "icon": "overlay-text",
+    "description": "Shows arbitrary blocks (e.g. a Contact Form 7 form) in an overlay/modal, triggered by a button.",
+    "textdomain": "sev-simple-modal-dialog",
+    "attributes": {
+        "showTriggerButton": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "supports": {
+        "anchor": true
+    },
+    "editorScript": "sev-simple-modal-dialog-editor-script"
+}
